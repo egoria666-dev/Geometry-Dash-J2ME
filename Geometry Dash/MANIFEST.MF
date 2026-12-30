@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+MIDlet-Name: Geometry Dash
+MIDlet-Version: 2.0
+MIDlet-Vendor: Dev
+MIDlet-1: Geometry Dash, /gj2meicon.png, GameMIDlet
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
+Nokia-MIDlet-Original-Display-Size: 400,240
+Nokia-MIDlet-Target-Display-Size: 400,240
+Nokia-MIDlet-App-Orientation: landscape
+Nokia-MIDlet-On-Screen-Keypad: no
